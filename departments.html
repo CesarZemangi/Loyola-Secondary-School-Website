@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Departments - Loyola Secondary School</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .department-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .department-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .department-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .department-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .department-card h3 {
+      padding: 1rem;
+      background: maroon;
+      color: white;
+      margin: 0;
+    }
+
+    .department-card p {
+      padding: 0 1rem 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+              <div class="logo">
+        <img src="loyola.jpg" alt="School Logo" class="school-logo" style="width: 150px; height: auto;">
+      </div>
+      <ul class="nav-links">
+         <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="projects.html">Projects and Innovations</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+  </header>
+<section class="department-intro fade-in" style="padding: 2rem; background-color: #f9f9f9;">
+  <div class="container" style="max-width: 900px; margin: 0 auto; text-align: center;">
+    <h2 style="font-size: 2rem; color: maroon; margin-bottom: 1rem;">Empowering Through Practical Skills</h2>
+    <p style="font-size: 1.1rem; line-height: 1.6; color: #333;">
+      At Loyola Secondary School, departments are more than just classrooms—they are vibrant hubs where students gain hands-on skills, technical expertise, and creative confidence.
+      From engineering basics to digital storytelling, each department plays a vital role in shaping well-rounded individuals ready to face the future.
+    </p>
+    <p style="font-size: 1.1rem; line-height: 1.6; margin-top: 1rem; color: #333;">
+      These departments also help the school run smoothly by integrating vocational training with daily operations.
+      Students contribute directly to energy systems, media outreach, school catering, and even school infrastructure,
+      learning to serve while gaining lifelong knowledge. Their work reflects Jesuit values of excellence, service, and innovation.
+    </p>
+  </div>
+</section>
+
+  <section>
+    <h2 style="text-align: center; margin-top: 2rem;">Our Vocational Departments</h2>
+    <div class="department-grid">
+      <div class="department-card">
+        <img src="electrical.jpeg" alt="Electrical Dept">
+        <h3>Electrical Systems</h3>
+        <p>Learn the basics of electrical wiring and solar system installation with hands-on practical sessions.</p>
+      </div>
+      <div class="department-card">
+        <img src="computer.jpeg" alt="Computer Science">
+        <h3>Computer Science</h3>
+        <p>Empowering students with digital literacy, programming, and office productivity skills.</p>
+      </div>
+      <div class="department-card">
+        <img src="welding.jpeg" alt="Masonry and Welding">
+        <h3>Masonry & Welding</h3>
+        <p>Shaping builders of tomorrow through bricklaying, structural design, and welding techniques.</p>
+      </div>
+      <div class="department-card">
+        <img src="tailoring.jpeg" alt="Tailoring & Culinary Arts">
+        <h3>Tailoring & Culinary Arts</h3>
+        <p>Equipping learners with creative skills in fashion and nutritious meal preparation.</p>
+      </div>
+      <div class="department-card">
+        <img src="media.jpeg" alt="Media">
+        <h3>Media & Journalism</h3>
+        <p>Producing storytellers with skills in photography, video editing, reporting, and media ethics.</p>
+      </div>
+      <div class="department-card">
+        <img src="music.jpeg" alt="Music">
+        <h3>Music & Instruments</h3>
+        <p>Students learn to play instruments and understand music theory and performance skills.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

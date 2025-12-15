@@ -1,0 +1,304 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+  background-color: maroon;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+nav .logo img {
+  .school-logo {
+  width: 100px;
+  max-width: 100%;
+  height: auto;
+}
+
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.programs {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.programs h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.programs-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.program {
+  flex: 1;
+  min-width: 250px;
+  max-width: 32%;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.nav-links li a:hover {
+  color: yellow;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* For mobile toggle */
+.nav-links.active {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 70px;
+  right: 0;
+  background-color: maroon;
+  width: 100%;
+  text-align: center;
+  padding: 1rem 0;
+  z-index: 999;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(128, 0, 0, 0.7), rgba(128, 0, 0, 0.7)), url('hero-image.jpg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.sliding-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  animation: fadeIn 2s ease-in-out;
+  color: yellow;
+}
+.contact-section {
+  padding: 40px;
+  background: #f9f9f9;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.contact-info, .contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-info i {
+  color: #2c3e50;
+  margin-right: 8px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.btn-submit {
+  background-color: #2c3e50;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #1a252f;
+}
+
+.social-links a {
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Section Styling */
+section {
+  padding: 3rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section h2 {
+  color: maroon;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  border-left: 5px solid yellow;
+  padding-left: 0.75rem;
+}
+
+section p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* Carousel Styles */
+.carousel-item {
+  transition: transform 0.5s ease-in-out;
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: maroon;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+.about-details {
+  padding: 2rem;
+  background-color: #fff;
+  text-align: center;
+}
+
+.about-details h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.pillar {
+  flex: 1;
+  min-width: 250px;
+  max-width: 32%;
+  background-color: #f1f1f1;
+  padding: 1rem;
+  border-radius: 8px;
+}
+.academic-highlights {
+  padding: 2rem;
+  background-color: #fafafa;
+  text-align: center;
+}
+
+.academic-highlights h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.academic-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.highlight {
+  flex: 1;
+  min-width: 250px;
+  max-width: 32%;
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.highlight-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+
+.dot.active {
+  background-color: yellow;
+}
+
+/* Footer */
+footer {
+  background-color: maroon;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+}

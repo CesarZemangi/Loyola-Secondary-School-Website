@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Loyola Secondary School Website</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- AOS Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+</head>
+<style>
+  .social-sidebar {
+    position: fixed;
+    top: 40%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 1000;
+  }
+
+  .social-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .social-sidebar ul li {
+    margin: 12px 0;
+    transition: transform 0.3s ease;
+  }
+
+  .social-sidebar ul li:hover {
+    transform: scale(1.2) translateX(8px);
+  }
+
+  .social-sidebar ul li a img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .social-sidebar ul li a img:hover {
+    transform: rotate(5deg);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+  }
+</style>
+
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="loyola.jpg" alt="School Logo" class="school-logo" style="width: 100px; height: auto;">
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+         <li><a href="history.html">History</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="projects.html">Projects and Innovations</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+    <div class="hero">
+      <h1 class="sliding-text">Welcome to Loyola Secondary School (LSS)</h1>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="about-content">
+      <p>
+        At Loyola Secondary School, we are dedicated to nurturing the minds and hearts of our students.
+        As a nonprofit Jesuit secondary school, our mission is to form young men and women who are
+        intellectually competent, socially responsible, and committed to making a positive impact in
+        their communities. We strive to illuminate and transform the nation through the Jesuit tradition
+        of excellence, service, and justice.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section class="events">
+    <h2>Our Mission</h2>
+    <p>
+      Our mission is to provide a holistic education that fosters academic excellence, personal growth,
+      and social responsibility. We believe that education is not just about acquiring knowledge but also
+      about developing character and values. Our students are encouraged to think critically, act
+      compassionately, and lead with integrity.
+    </p>
+  </section>
+
+  <!-- Academic Programs Section -->
+  <section class="events">
+    <h2>Academic Programs</h2>
+    <p>
+      Loyola Secondary School offers a comprehensive curriculum designed to challenge and inspire students.
+      Our academic programs include a wide range of subjects, such as:
+    </p>
+    <ul>
+      <li><strong>Sciences:</strong> Biology, Chemistry, Physics, and Environmental Science</li>
+      <li><strong>Humanities:</strong> History, Geography, Literature, and Philosophy</li>
+      <li><strong>Mathematics:</strong> Algebra, Geometry, Calculus, and Statistics</li>
+      <li><strong>Arts:</strong> Visual Arts, Music, and Drama</li>
+      <li><strong>Technology:</strong> Computer Science and Information Technology</li>
+    </ul>
+    <p>
+      We also offer Advanced Placement (AP) courses and extracurricular academic clubs that encourage
+      students to explore their interests and excel in their studies.
+    </p>
+  </section>
+
+  <!-- Extracurricular Activities Section -->
+  <section class="events">
+    <h2>Extracurricular Activities</h2>
+    <p>
+      At LSS, we believe that education extends beyond the classroom. Our vibrant extracurricular program includes:
+    </p>
+    <ul>
+      <li><strong>Sports:</strong> Basketball, Soccer, Volleyball, Track and Field, and more</li>
+      <li><strong>Clubs:</strong> Debate Club, Science Club, Art Club, and Student Government</li>
+      <li><strong>Community Service:</strong> Opportunities to engage with local organizations and make a difference in the community</li>
+      <li><strong>Cultural Events:</strong> Celebrations of diversity through festivals, performances, and art exhibitions</li>
+    </ul>
+    <p>
+      These activities help students develop teamwork, leadership skills, and a sense of belonging.
+    </p>
+  </section>
+
+
+  <!-- Community Involvement Section -->
+  <section class="events">
+    <h2>Community Involvement</h2>
+    <p>
+      We are proud to be an integral part of our community. Our students participate in various service projects,
+      helping to address local needs and promote social justice. Through partnerships with local organizations,
+      we encourage our students to become active citizens who contribute positively to society.
+    </p>
+  </section>
+
+  <!-- Our Values Section -->
+  <section class="events">
+    <h2>Our Values</h2>
+    <p>
+      At Loyola Secondary School, we uphold the values of respect, integrity, compassion, and excellence.
+      We foster an inclusive environment where every student feels valued and empowered to reach their full potential.
+      Our dedicated faculty and staff are committed to providing personalized support and guidance, ensuring that
+      each student thrives academically and personally.
+    </p>
+  </section>
+
+  <!-- Join Us Section -->
+  <section class="events">
+    <h2>Join Us</h2>
+    <p>
+      We invite you to explore our school and discover the opportunities that await you at Loyola Secondary School.
+      Together, let us embark on a journey of learning, growth, and service that will prepare you for a successful future.
+    </p>
+  </section>
+  <section class="programs">
+  <h2>Community Programs</h2>
+  <div class="programs-container">
+    <div class="program">
+      <h3>Outreach Programs</h3>
+      <p>
+        Our outreach initiatives aim to uplift surrounding communities through education,
+        health awareness, and empowerment activities led by students and staff.
+      </p>
+    </div>
+    <div class="program">
+      <h3>Feeding Program</h3>
+      <p>
+        The feeding program ensures that students receive nutritious meals, supporting their
+        health, focus, and academic performance throughout the school day.
+      </p>
+    </div>
+    <div class="program">
+      <h3>Farming Activities</h3>
+      <p>
+        Through school farming projects, students engage in practical agriculture while promoting
+        sustainability and self-reliance in food production.
+      </p>
+    </div>
+  </div>
+</section>
+<section>
+    <!-- Social Media Sidebar with AOS Bounce -->
+<div class="social-sidebar" data-aos="zoom-in-up" data-aos-duration="1000">
+  <ul>
+    <li><a href="https://facebook.com" target="_blank"><img src="facebook.jpg" alt="Facebook" /></a></li>
+    <li><a href="https://twitter.com" target="_blank"><img src="twitter.png" alt="Twitter" /></a></li>
+    <li><a href="https://instagram.com" target="_blank"><img src="insta.png" alt="Instagram" /></a></li>
+    <li><a href="https://youtube.com" target="_blank"><img src="youtube.jpg" alt="YouTube" /></a></li>
+  </ul>
+</div>
+</section>
+<section class="news-section">
+  <h2 style="text-align: center;">🗞️ News & Announcements</h2>
+  <div class="marquee-wrapper">
+    <div class="marquee-content">
+      <span>📢 Admission for the 2025 Academic Year is now open!</span>
+      <span>🎓 Loyola celebrates 20 years since reopening in 2004!</span>
+      <span>🔌 New Renewable Energy Lab launched by Electrical Department!</span>
+      <span>🎉 Loyola Day Ceremony scheduled for July 31st, 2025.</span>
+      <span>🎉 Parents Teachers Meeting will be contacted on Friday 2nd May</span>
+      <span>🎉 School will launch the new mansion and the computer lab</span>
+      <span>🎉 Easter Trip for teachers is postponed, it will be after two weeks</span>
+      <span>🎉Loyola will launch a new department carpentry</span>
+      <span>🎉The school has launged a new system Digital stewardship</span>
+      <span>🎉The National conference contacted by computer science will begin on 22nd Friday 2025</span>
+      <span>🎉Administration is hereby announcing to all the staff members and non staff members, that the meeting for this month is scheduled for May 1st 2025</span>
+    </div>
+  </div>
+</section>
+
+<!-- CSS Styling -->
+<style>
+  .marquee-wrapper {
+    width: 100%;
+    overflow: hidden;
+    background-color: #e9f5ff;
+    padding: 1rem 0;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .marquee-content {
+    display: inline-block;
+    white-space: nowrap;
+    animation: scroll-left 30s linear infinite;
+    font-size: 1.1rem;
+    color: #2c3e50;
+  }
+
+  .marquee-content span {
+    display: inline-block;
+    margin-right: 50px;
+  }
+
+  .marquee-wrapper:hover .marquee-content {
+    animation-play-state: paused;
+  }
+
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(100%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+</style>
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects - Loyola Secondary School</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .project-container {
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .project {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      background-color: #f9f9f9;
+      border-left: 6px solid maroon;
+      border-radius: 8px;
+      padding: 1rem;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: scale(1.01);
+    }
+
+    .project img {
+      max-width: 300px;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-right: 1rem;
+    }
+
+    .project-content {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+              <div class="logo">
+        <img src="loyola.jpg" alt="School Logo" class="school-logo" style="width: 150px; height: auto;">
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="projects.html">Projects and Innovations</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <section class="project-container">
+    <h2 style="text-align:center;">Ongoing Projects & Innovations</h2>
+
+    <div class="project">
+      <img src="green.jpeg" alt="Solar Power Project">
+      <div class="project-content">
+        <h3>Green Campus Initiative</h3>
+        <p>Installation of solar panels to power classrooms and dormitories while teaching students the importance of sustainable energy.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="farming.jpeg" alt="School Farm">
+      <div class="project-content">
+        <h3>School Farming Program</h3>
+        <p>Agricultural projects for growing maize, vegetables, and fruits. Students learn eco-friendly farming methods.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="feeding.png" alt="Feeding Project">
+      <div class="project-content">
+        <h3>Student Feeding Program</h3>
+        <p>Daily nutrition support to ensure that students are well-fed and able to focus on learning.</p>
+      </div>
+    </div>
+  </section>
+<section class="projects-highlight fade-in">
+  <h2 style="text-align: center; margin-bottom: 2rem;">Ongoing Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <img src="biogas.jpeg" alt="Biogas Project">
+      <h3>Biogas (Biotechnology)</h3>
+      <p>Harnessing organic waste to produce clean energy, promoting sustainability and innovation.</p>
+    </div>
+    <div class="project-card">
+      <img src="hall.jpeg" alt="Multipurpose Hall">
+      <h3>Multipurpose Hall</h3>
+      <p>Construction of a large hall to host assemblies, events, and educational forums for students and staff.</p>
+    </div>
+    <div class="project-card">
+      <img src="energy.jpeg" alt="Renewable Energy">
+      <h3>Renewable Energy</h3>
+      <p>Installation of solar panels to provide consistent and eco-friendly power for classrooms and dormitories.</p>
+    </div>
+    <div class="project-card">
+      <img src="carpentry.jpeg" alt="Carpentry Dept">
+      <h3>Carpentry Department</h3>
+      <p>Establishing a new workshop to train students in practical woodworking and furniture design skills.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .fade-in {
+    animation: fadeInUp 1.5s ease;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding: 1rem 2rem;
+  }
+
+  .project-card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .project-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+  }
+
+  .project-card h3 {
+    margin: 0.5rem 0;
+    color: maroon;
+  }
+
+  .project-card p {
+    font-size: 0.95rem;
+    color: #444;
+  }
+</style>
+
+</body>
+</html>

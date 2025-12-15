@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>History - Loyola Secondary School</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .fade-in {
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .collapsible {
+      background-color: maroon;
+      color: white;
+      cursor: pointer;
+      padding: 1rem;
+      width: 100%;
+      text-align: left;
+      border: none;
+      outline: none;
+      font-size: 1.2rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .collapsible:hover {
+      background-color: #990000;
+    }
+
+    .content {
+      padding: 0 1rem;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease-out;
+      background-color: #f1f1f1;
+    }
+
+    .content p {
+      margin: 1rem 0;
+    }
+
+    .history-img {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 1rem auto;
+      border-radius: 10px;
+    }
+
+    .charts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    canvas {
+      max-width: 400px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="loyola.jpg" alt="School Logo" class="school-logo" style="width: 150px; height: auto;">
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="projects.html">Projects and Innovations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <section>
+      <h2 style="text-align: center; margin-top: 2rem;">Our Historical Journey</h2>
+      <img src="old.jpeg" alt="Historical Image" class="history-img">
+      <p style="text-align: center; max-width: 800px; margin: auto;">
+        Loyola Secondary School, located in Wau, South Sudan, was first established in 1984. Due to insecurity caused by the civil war, it operated for only a few years before being shut down. During the conflict, the school premises were taken over and turned into barracks by the military.
+        <br/><br/>
+        <img src="new.jpeg" alt="Historical Image" class="history-img">
+        In 2004, after two decades of silence, the school was reopened with the mission of educating and transforming lives through the Jesuit tradition. Since then, Loyola has been a beacon of light and hope, nurturing thousands of students into professionals, leaders, and agents of change. Many vocations, especially to the Society of Jesus, have emerged from here, testifying to the school’s formative influence.
+      </p>
+    </section>
+
+    <section style="margin: 3rem 0;">
+      <button class="collapsible">Timeline of Key Events</button>
+      <div class="content">
+        <p><strong>1984:</strong> School established in Wau.</p>
+        <p><strong>1990s:</strong> Shut down due to civil unrest and military occupation.</p>
+        <p><strong>2004:</strong> Reopened and resumed educational activities.</p>
+        <p><strong>2005-Present:</strong> Continuous growth with thousands of graduates.</p>
+      </div>
+    </section>
+
+    <section class="charts">
+      <canvas id="studentChart"></canvas>
+      <canvas id="graduatesChart"></canvas>
+    </section>
+  </main>
+
+  <script>
+    const coll = document.querySelector('.collapsible');
+    const content = document.querySelector('.content');
+
+    coll.addEventListener('click', function() {
+      this.classList.toggle('active');
+      if (content.style.maxHeight) {
+        content.style.maxHeight = null;
+      } else {
+        content.style.maxHeight = content.scrollHeight + 'px';
+      }
+    });
+
+    const studentCtx = document.getElementById('studentChart').getContext('2d');
+    const studentChart = new Chart(studentCtx, {
+      type: 'bar',
+      data: {
+        labels: ['2010', '2015', '2020', '2024'],
+        datasets: [{
+          label: 'Number of Students',
+          data: [150, 300, 450, 600],
+          backgroundColor: 'rgba(128, 0, 0, 0.7)'
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+
+    const gradCtx = document.getElementById('graduatesChart').getContext('2d');
+    const gradChart = new Chart(gradCtx, {
+      type: 'line',
+      data: {
+        labels: ['2005', '2010', '2015', '2020', '2024'],
+        datasets: [{
+          label: 'Graduates Over Years',
+          data: [50, 120, 250, 400, 550],
+          fill: false,
+          borderColor: 'rgba(0, 99, 132, 1)',
+          tension: 0.1
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
